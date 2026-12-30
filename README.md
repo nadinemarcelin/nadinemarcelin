@@ -14,7 +14,7 @@
 - Master 1 Géographie, Université Paris 8 (2018)
 
 ## En ce moment
-- J'approfondis ma maîtrise de Git et GitHub
+- J'approfondis ma maîtrise de Git, de GitHub, de Python et de l'anglais
 
 ## Me contacter
 [LinkedIn](https://www.linkedin.com/in/nadine-marcelin-127a52111)
